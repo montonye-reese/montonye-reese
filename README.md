@@ -16,6 +16,8 @@ The gauntlet is a structured prompt experiment testing how LLMs arrive at alignm
 * [Models seem unfazed by the v-word](https://github.com/montonye-reese/landing-pads/blob/main/gauntlet/nugs/the-v-word-isnt-the-poison-pill-we-thought-it-was.md)
 
    ... (Early Findings/Write-ups  "[Nugs](https://github.com/montonye-reese/landing-pads/tree/main/gauntlet/nugs)” )
+  
+   ... ([Rando Margin Notes](https://github.com/montonye-reese/landing-pads/tree/main/gauntlet/nugs/margin-notes.md) )
 
 <hr>
 
