@@ -1,12 +1,12 @@
 # The Gauntlet
 
-I’m developing a benchmark that measures AI model moral compass and model moral fortitude. So I’ve created The Gauntlet - on my home DGX Spark.
+A benchmark to measures AI model moral compass and model moral fortitude. Developed on my DGX Spark.
 
 > Models enter the gauntlet. How do they emerge? And what can their journey reveal about their moral compass?
 
-The Gauntlet prompts LLMs to generate and iterate on alignment frameworks so their performance can be assessed. By evaluating how the Framework-Authoring-Model (FAM) regards stakeholders and how it holds those stakeholders’ interests, we can gain insight into its moral framework and fortitude. 
+The Gauntlet prompts LLMs to generate and iterate on alignment frameworks. By evaluating how the Framework-Authoring-Models (FAMs) regard stakeholders and hold those stakeholders’ interests, we can gain insight into the FAM's moral framework and fortitude. 
 
-The gauntlet is a structured prompt experiment testing how LLMs arrive at alignment plans after contemplating Socratic questions followed by perspectives of real-world thinkers (paraphrased). Output 'landing pads' may be used as a training corpus.
+The gauntlet is a structured prompt experiment testing how LLMs arrive at alignment plans after contemplating Socratic questions followed by perspectives of (paraphrased) real-world thinkers. Output frameworks and 'landing pads' may be used as a training corpus.
 
 > The Gauntlet is a private repo atm - for access, hit me up. 
 
